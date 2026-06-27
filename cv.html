@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jannatul Jisan - Resume</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #0F172A; /* Slate 900 */
+            --accent-color: #2563EB; /* Blue 600 */
+            --text-color: #1E293B; /* Slate 800 */
+            --text-muted: #64748B; /* Slate 500 */
+            --bg-light: #F8FAFC; /* Slate 50 */
+            --border-color: #E2E8F0; /* Slate 200 */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-color);
+            background-color: #F1F5F9;
+            line-height: 1.5;
+            padding: 2rem 0;
+        }
+
+        .resume-container {
+            max-width: 820px;
+            margin: 0 auto;
+            background: #fff;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+            border-radius: 12px;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 290px 1fr;
+        }
+
+        /* Left Column / Sidebar */
+        .sidebar {
+            background-color: var(--bg-light);
+            padding: 3rem 2rem;
+            border-right: 1px solid var(--border-color);
+        }
+
+        .profile-section {
+            text-align: left;
+            margin-bottom: 2.5rem;
+        }
+
+        .profile-name {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 0.4rem;
+            line-height: 1.1;
+        }
+
+        .profile-title {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--accent-color);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .contact-list {
+            list-style: none;
+            margin-bottom: 2.5rem;
+        }
+
+        .contact-item {
+            font-size: 0.85rem;
+            color: var(--text-color);
+            margin-bottom: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .contact-item i {
+            color: var(--accent-color);
+            width: 16px;
+            text-align: center;
+            font-size: 0.95rem;
+        }
+
+        .contact-item a {
+            color: var(--text-color);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .contact-item a:hover {
+            color: var(--accent-color);
+        }
+
+        .sidebar-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 0.4rem;
+            margin-bottom: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .sidebar-block {
+            margin-bottom: 2.5rem;
+        }
+
+        .sidebar-block:last-child {
+            margin-bottom: 0;
+        }
+
+        .skills-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .skills-group:last-child {
+            margin-bottom: 0;
+        }
+
+        .skills-group h4 {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 0.6rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .skill-tag {
+            font-size: 0.75rem;
+            background-color: #E2E8F0;
+            color: #334155;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+
+        .cert-item {
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .cert-item i {
+            color: var(--accent-color);
+            font-size: 0.95rem;
+            margin-top: 3px;
+        }
+
+        .cert-name {
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--text-color);
+            line-height: 1.3;
+        }
+
+        /* Right Column / Main Body */
+        .main-body {
+            padding: 3rem 2.5rem;
+        }
+
+        .section {
+            margin-bottom: 2.5rem;
+        }
+
+        .section:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 0.3rem;
+            margin-bottom: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .summary-text {
+            font-size: 0.95rem;
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .timeline-item {
+            margin-bottom: 1.8rem;
+        }
+
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .timeline-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.3rem;
+        }
+
+        .timeline-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .timeline-date {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--accent-color);
+            white-space: nowrap;
+        }
+
+        .timeline-subtitle {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            margin-bottom: 0.6rem;
+        }
+
+        .timeline-desc {
+            font-size: 0.9rem;
+            color: var(--text-color);
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .timeline-bullets {
+            list-style-type: square;
+            margin-left: 1.2rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .timeline-bullets li {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 0.3rem;
+            line-height: 1.4;
+        }
+
+        .tech-list {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--accent-color);
+            background: var(--bg-light);
+            padding: 4px 8px;
+            border-radius: 4px;
+            display: inline-block;
+        }
+
+        .print-btn-container {
+            max-width: 820px;
+            margin: 1.5rem auto 0 auto;
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+
+        .print-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 0.6rem 1.2rem;
+            background-color: var(--primary-color);
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.2s, background-color 0.2s;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .print-btn:hover {
+            background-color: var(--accent-color);
+        }
+
+        .print-btn.btn-secondary {
+            background-color: #64748B;
+        }
+
+        .print-btn.btn-secondary:hover {
+            background-color: #475569;
+        }
+
+        /* Print styling overrides */
+        @media print {
+            body {
+                background-color: #fff;
+                padding: 0;
+            }
+
+            .resume-container {
+                box-shadow: none;
+                max-width: 100%;
+                border-radius: 0;
+            }
+
+            .print-btn-container {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="profile-section">
+                <h1 class="profile-name">Jannatul Jisan</h1>
+                <p class="profile-title">Data & Football Analyst</p>
+            </div>
+
+            <div class="sidebar-block">
+                <h3 class="sidebar-title">Contact</h3>
+                <ul class="contact-list">
+                    <li class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:jannatuljisan5@gmail.com">jannatuljisan5@gmail.com</a>
+                    </li>
+                    <li class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+880 1924500300</span>
+                    </li>
+                    <li class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Dhaka, Bangladesh</span>
+                    </li>
+                    <li class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <a href="https://github.com/jisan3459" target="_blank">github.com/jisan3459</a>
+                    </li>
+                    <li class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <a href="https://www.linkedin.com/in/jannatul-jisan-3b5822185/" target="_blank">linkedin.com/in/jisan3459</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="sidebar-block">
+                <h3 class="sidebar-title">Skills</h3>
+                <div class="skills-group">
+                    <h4>Analytics & ML</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Data Analysis</span>
+                        <span class="skill-tag">Football Scouting</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">Scikit-Learn</span>
+                        <span class="skill-tag">PCA</span>
+                    </div>
+                </div>
+
+                <div class="skills-group">
+                    <h4>Web Development</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">PHP</span>
+                        <span class="skill-tag">Laravel</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">Spring Boot</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">HTML5 / CSS3</span>
+                        <span class="skill-tag">MySQL</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-block">
+                <h3 class="sidebar-title">Certifications</h3>
+                <div class="cert-item">
+                    <i class="fas fa-award"></i>
+                    <span class="cert-name">The Art of Communication</span>
+                </div>
+                <div class="cert-item">
+                    <i class="fas fa-award"></i>
+                    <span class="cert-name">Corporate Presentation Skills</span>
+                </div>
+                <div class="cert-item">
+                    <i class="fas fa-award"></i>
+                    <span class="cert-name">LinkedIn 101</span>
+                </div>
+                <div class="cert-item">
+                    <i class="fas fa-award"></i>
+                    <span class="cert-name">Sharpen Your Interview Skills</span>
+                </div>
+                <div class="cert-item">
+                    <i class="fas fa-award"></i>
+                    <span class="cert-name">Smart CV</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Body -->
+        <main class="main-body">
+            <!-- Summary -->
+            <section class="section">
+                <h2 class="section-title">Professional Summary</h2>
+                <p class="summary-text">
+                    Analytical and results-oriented Computer Science student with a strong specialization in Data Science, Machine Learning, and Football Analytics. Experienced in building robust data pipelines, feature engineering, and applying dimensionality reduction (PCA) for sports analytics. Proficient in full-stack web development using modern frameworks like Spring Boot and Laravel. Adept at bridging the gap between raw data sets and strategic operational insights.
+                </p>
+            </section>
+
+            <!-- Education -->
+            <section class="section">
+                <h2 class="section-title">Education</h2>
+                <div class="timeline-item">
+                    <div class="timeline-header">
+                        <h3 class="timeline-title">B.Sc. in Computer Science & Engineering</h3>
+                        <span class="timeline-date">2022 - 2026</span>
+                    </div>
+                    <div class="timeline-subtitle">United International University — Dhaka, Bangladesh</div>
+                    <p class="timeline-desc">
+                        Focused on Data Science, Artificial Intelligence, and Advanced OOP.
+                    </p>
+                    <ul class="timeline-bullets">
+                        <li><strong>Final Year Project:</strong> "Predictive Analytics in Modern Football using Deep Learning" — Analyzed tactical match patterns and player attributes to evaluate expected threat.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Key Projects -->
+            <section class="section">
+                <h2 class="section-title">Key Projects</h2>
+                
+                <div class="timeline-item">
+                    <div class="timeline-header">
+                        <h3 class="timeline-title">Football Player Recommendation System</h3>
+                        <span class="timeline-date">Jun 2026 - Present</span>
+                    </div>
+                    <p class="timeline-desc">
+                        Developed a similarity-matching scouting tool for recruitment analysis.
+                    </p>
+                    <ul class="timeline-bullets">
+                        <li>Engineered a Python ETL pipeline to clean and process raw event and scouting data.</li>
+                        <li>Utilized PCA compression to reduce dimensional complexity while preserving 95%+ variance.</li>
+                        <li>Implemented KNN similarity metrics to match scouts' target criteria against a player base.</li>
+                        <li>Built a web interface using Flask to visualize recommended players and comparison metrics.</li>
+                    </ul>
+                    <div class="tech-list">Technologies: Python, Flask, ML (Scikit-Learn), PCA, KNN, JavaScript, HTML, CSS</div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-header">
+                        <h3 class="timeline-title">Disaster Management & Relief Portal</h3>
+                        <span class="timeline-date">May 2026 - Jun 2026</span>
+                    </div>
+                    <p class="timeline-desc">
+                        Collaborated on a portal web system coordinating relief distributions during extreme weather.
+                    </p>
+                    <ul class="timeline-bullets">
+                        <li>Designed schema models for volunteer registrations, inventory items, and relief distribution logs.</li>
+                        <li>Implemented a cross-portal real-time support chat system for camp managers and volunteers.</li>
+                        <li>Automated donor verification processes, processing and recording donations securely in MySQL.</li>
+                    </ul>
+                    <div class="tech-list">Technologies: PHP, Laravel, MySQL, JavaScript, HTML, CSS</div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-header">
+                        <h3 class="timeline-title">BookSphere - Smart Reading & Sharing Platform</h3>
+                        <span class="timeline-date">Late 2025 - Early 2026</span>
+                    </div>
+                    <p class="timeline-desc">
+                        Built a gamified social platform promoting reading accessibility and community engagement.
+                    </p>
+                    <ul class="timeline-bullets">
+                        <li>Integrated AI summarization APIs to generate book overviews and extract key reading insights.</li>
+                        <li>Created a peer-to-peer exchange database management script facilitating physical book trades.</li>
+                        <li>Built a tracker dashboard using custom charts to display reading trends, speeds, and spending.</li>
+                    </ul>
+                    <div class="tech-list">Technologies: Java, Spring Boot, AI APIs, JS, HTML, CSS, Chart.js</div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Print Button for convenience -->
+    <div class="print-btn-container">
+        <button onclick="window.print()" class="print-btn">
+            <i class="fas fa-print"></i> Print / Save as PDF
+        </button>
+        <a href="index.html" class="print-btn btn-secondary">
+            <i class="fas fa-arrow-left"></i> Back to Portfolio
+        </a>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jannatul Jisan | Portfolio</title>
+    <meta name="description" content="Portfolio of Jannatul Jisan, Data Enthusiast and Football Analyst.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Mobile Toggle -->
+    <div class="mobile-toggle" id="mobile-toggle">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <!-- Style Switcher Panel -->
+    <div class="style-switcher" id="style-switcher">
+        <div class="style-switcher-toggler" id="style-switcher-toggler">
+            <i class="fas fa-cog"></i>
+        </div>
+        <h4 class="switcher-title">Style Switcher</h4>
+        
+        <!-- Accent Theme Colors -->
+        <div class="switcher-section">
+            <h5>Accent Color</h5>
+            <div class="colors">
+                <span class="color-dot active" data-color="#3B82F6" style="background-color: #3B82F6;" title="Electric Blue"></span>
+                <span class="color-dot" data-color="#E61E38" style="background-color: #E61E38;" title="Crimson Red"></span>
+                <span class="color-dot" data-color="#F97316" style="background-color: #F97316;" title="Orange"></span>
+                <span class="color-dot" data-color="#F59E0B" style="background-color: #F59E0B;" title="Yellow"></span>
+                <span class="color-dot" data-color="#10B981" style="background-color: #10B981;" title="Green"></span>
+            </div>
+        </div>
+
+        <!-- Background Presets -->
+        <div class="switcher-section">
+            <h5>Background Color</h5>
+            <div class="bg-presets">
+                <span class="bg-dot active" data-bg="#0F172A" style="background-color: #0F172A;" title="Dark Slate"></span>
+                <span class="bg-dot" data-bg="#070b13" style="background-color: #070b13;" title="Midnight Blue"></span>
+                <span class="bg-dot" data-bg="#050505" style="background-color: #050505;" title="Pure Black"></span>
+                <span class="bg-dot" data-bg="#051914" style="background-color: #051914;" title="Deep Forest"></span>
+                <span class="bg-dot" data-bg="#120E25" style="background-color: #120E25;" title="Royal Purple"></span>
+            </div>
+        </div>
+
+        <!-- Custom Background Color Picker -->
+        <div class="switcher-section">
+            <h5>Custom Background</h5>
+            <div class="custom-color-picker-container">
+                <input type="color" id="bg-color-picker" value="#0F172A">
+                <label for="bg-color-picker" class="picker-label">Select Color</label>
+            </div>
+        </div>
+
+        <!-- Body Skin (Light / Dark) -->
+        <div class="switcher-section">
+            <h5>Body Skin</h5>
+            <div class="skin-options">
+                <label class="skin-label"><input type="radio" name="body-skin" value="dark" checked> Dark</label>
+                <label class="skin-label"><input type="radio" name="body-skin" value="light"> Light</label>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+        <div class="branding">
+            <span class="bracket">[</span>
+            <span class="name-first">Jannatul</span>
+            <span class="name-last">Jisan</span>
+            <span class="bracket">]</span>
+        </div>
+
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#home" class="nav-link active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#about" class="nav-link"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="#experience" class="nav-link"><i class="fas fa-briefcase"></i> Experience</a></li>
+                <li><a href="#education" class="nav-link"><i class="fas fa-graduation-cap"></i> Education</a></li>
+                <li><a href="#certifications" class="nav-link"><i class="fas fa-award"></i> Certifications</a></li>
+                <li><a href="#services" class="nav-link"><i class="fas fa-laptop-code"></i> Services</a></li>
+                <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+
+        <footer class="sidebar-footer">
+            <p>&copy;2026 Jannatul Jisan | v 1.0.0</p>
+        </footer>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- 2. Home Section (Hero) -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <div class="avatar-container">
+                    <img src="assets/jisan.jpg" alt="Jannatul Jisan" class="avatar">
+                </div>
+                <h1 class="hero-title">Jannatul Jisan</h1>
+                <h2 class="hero-subtitle">
+                    <span class="typing-text"></span><span class="cursor">&nbsp;</span>
+                </h2>
+                <div class="social-icons">
+                    <a href="https://github.com/jisan3459" target="_blank" class="social-btn"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/jannatul-jisan-3b5822185/" target="_blank"
+                        class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.facebook.com/jisan.j.452060" target="_blank" class="social-btn"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/j._jisan/" target="_blank" class="social-btn"><i
+                            class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. About Me Section -->
+        <section id="about" class="about-section section-padding">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-container">
+                <div class="about-left">
+                    <h3>I'm Jannatul Jisan | <span class="highlight">Data Enthusiast & Football Analyst</span></h3>
+                    <p>
+                        I am passionate about deriving actionable insights from complex datasets and analyzing the
+                        beautiful game of football. With a strong analytical mindset, I bridge the gap between raw data
+                        and strategic decision-making. My approach focuses on rigorous methodology, continuous learning,
+                        and delivering high-quality, data-driven solutions.
+                    </p>
+                    <div class="info-grid">
+                        <div class="info-item"><strong>Birthday:</strong> 27 Jan 2002</div>
+                        <div class="info-item"><strong>Email:</strong> jannatuljisan5@gmail.com</div>
+                        <div class="info-item"><strong>City:</strong> Dhaka, Bangladesh</div>
+                        <div class="info-item"><strong>Website:</strong> jisan-portfolio.com</div>
+                        <div class="info-item"><strong>Phone:</strong> +880 1924500300</div>
+                        <div class="info-item"><strong>Freelance:</strong> <span
+                                class="status-available">Available</span></div>
+                    </div>
+                    <div class="about-buttons">
+                        <a href="cv.html" target="_blank" class="btn btn-primary"><i class="fas fa-file-pdf"></i> View / Print CV</a>
+                        <a href="#contact" class="btn btn-secondary">Hire me</a>
+                    </div>
+                </div>
+                <div class="about-right">
+                    <div class="skill-bar-container">
+                        <div class="skill-info">
+                            <span>Data Analysis</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-fill" data-width="90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar-container">
+                        <div class="skill-info">
+                            <span>Football Analytics</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-fill" data-width="95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar-container">
+                        <div class="skill-info">
+                            <span>Python & SQL</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-fill" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar-container">
+                        <div class="skill-info">
+                            <span>Machine Learning</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-fill" data-width="80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar-container">
+                        <div class="skill-info">
+                            <span>Full-Stack Web (React, Spring Boot,Laravel)</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-fill" data-width="80%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Experience & Research Timelines -->
+        <section id="experience" class="experience-section section-padding">
+            <h2 class="section-title">Experience & Research</h2>
+            <div class="timeline-container">
+                <!-- Column 1 -->
+                <div class="timeline-column">
+                    <h3 class="timeline-heading">Key Project Experience</h3>
+
+                    <div class="timeline-card">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Jun 2026 - Present</div>
+                        <h4 class="timeline-title">Football Player Recommendation System</h4>
+                        <p class="timeline-desc">Developed an ML-based player recommendation scouting system. Engineered
+                            a full pipeline extracting player stats, using PCA compression and KNN similarity matching,
+                            and built a Flask interface to serve recommendations.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">Machine Learning</span>
+                            <span class="tech-tag">JS</span>
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-card">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">May 2026 - Jun 2026</div>
+                        <h4 class="timeline-title">Disaster Management & Relief Portal</h4>
+                        <p class="timeline-desc">Engineered a Laravel-based relief coordination platform. Built
+                            functional donor, volunteer, and admin portal spaces with cross-role chat messaging,
+                            resource tracking databases, and donor receipt verification flows.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">JS</span>
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-card">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Late 2025 - Early 2026</div>
+                        <h4 class="timeline-title">BookSphere - Smart Reading & Sharing Platform</h4>
+                        <p class="timeline-desc">Created a gamified web ecosystem for readers featuring AI-powered book
+                            summarization, a peer-to-peer book swap/donation system, dynamic reading progress analytics,
+                            and crowdfunding options for self-publishing authors.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">AI APIs</span>
+                            <span class="tech-tag">JS</span>
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="timeline-column">
+                    <h3 class="timeline-heading">Data & Analytics Research</h3>
+
+                    <div class="timeline-card">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2026</div>
+                        <h4 class="timeline-title">Football Scouting ML Pipeline Research</h4>
+                        <p class="timeline-desc">Conducted research on dimensionality reduction techniques on
+                            large-scale football stats. Applied Principal Component Analysis (PCA) to compress
+                            multivariable scouting metrics while retaining 95%+ variance.</p>
+                    </div>
+
+                    <div class="timeline-card">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2025 - 2026</div>
+                        <h4 class="timeline-title">Advanced OOP System Architectures</h4>
+                        <p class="timeline-desc">Researched object-oriented design patterns (AOOP) applied in desktop
+                            and web frameworks. Implemented structural and behavioral patterns to optimize data parsing
+                            engines and UI state management.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Education Section -->
+        <section id="education" class="education-section section-padding">
+            <h2 class="section-title">Education</h2>
+            <div class="education-grid">
+                <div class="edu-card">
+                    <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="edu-details">
+                        <h4 class="edu-degree">B.Sc. in Computer Science & Engineering</h4>
+                        <span class="edu-institution">United International University</span>
+                        <span class="edu-date">2022 - 2026</span>
+                        <p class="edu-desc">Focus on Data Science and Artificial Intelligence. Final Year Project:
+                            "Predictive Analytics in Modern Football using Deep Learning".</p>
+                    </div>
+                </div>
+                <div class="edu-card">
+                    <div class="edu-icon"><i class="fas fa-certificate"></i></div>
+                    <div class="edu-details">
+                        <h4 class="edu-degree">Advanced Data Analytics Certification</h4>
+                        <span class="edu-institution">Global Data Institute</span>
+                        <span class="edu-date">2024</span>
+                        <p class="edu-desc">Intensive program covering big data processing, visualization, and advanced
+                            statistical modeling techniques.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section section-padding">
+            <h2 class="section-title">Certifications</h2>
+            <div class="certifications-grid">
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-comments"></i></div>
+                    <h4 class="cert-title">The Art of Communication</h4>
+                    <p class="cert-desc">Professional certification focused on mastering interpersonal communication, public speaking, and corporate negotiation.</p>
+                    <a href="Certification/certificate-art-of-communication.pdf" target="_blank" class="cert-btn"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-display"></i></div>
+                    <h4 class="cert-title">Corporate Presentation Skills</h4>
+                    <p class="cert-desc">Certification covering visual slide design, storytelling techniques, and confident executive-level delivery.</p>
+                    <a href="Certification/certificate-corporate-presentation-skills.pdf" target="_blank" class="cert-btn"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fab fa-linkedin"></i></div>
+                    <h4 class="cert-title">LinkedIn 101</h4>
+                    <p class="cert-desc">Strategy program on building a professional personal brand, optimizing LinkedIn profiles, and expanding network reach.</p>
+                    <a href="Certification/certificate-linkedin-101.pdf" target="_blank" class="cert-btn"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-user-tie"></i></div>
+                    <h4 class="cert-title">Sharpen Your Interview Skills</h4>
+                    <p class="cert-desc">Covers job interview strategies, body language, common behavioral questions, and modern presentation practices.</p>
+                    <a href="Certification/certificate-sharpen-your-interview-skills.pdf" target="_blank" class="cert-btn"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-file-pdf"></i></div>
+                    <h4 class="cert-title">Smart CV</h4>
+                    <p class="cert-desc">Focused on creating high-impact resumes, professional cover letters, and optimizing for Applicant Tracking Systems (ATS).</p>
+                    <a href="Certification/certificate-smart-cv.pdf" target="_blank" class="cert-btn"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Services Section -->
+        <section id="services" class="services-section section-padding">
+            <h2 class="section-title">My Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+                    <h4 class="service-title">Data Analysis</h4>
+                    <p class="service-desc">Transforming raw data into meaningful insights through comprehensive
+                        statistical analysis and visualization.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-futbol"></i></div>
+                    <h4 class="service-title">Football Analytics</h4>
+                    <p class="service-desc">Providing deep tactical and performance insights using modern tracking and
+                        event data from professional matches.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-brain"></i></div>
+                    <h4 class="service-title">Machine Learning</h4>
+                    <p class="service-desc">Building predictive models and algorithms to solve complex classification
+                        and regression problems.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-database"></i></div>
+                    <h4 class="service-title">Data Engineering</h4>
+                    <p class="service-desc">Designing robust data pipelines to extract, transform, and load structured
+                        and unstructured data efficiently.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-spider"></i></div>
+                    <h4 class="service-title">Web Crawling</h4>
+                    <p class="service-desc">Automated data extraction from various online platforms to fuel research and
+                        analytics models.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-chart-pie"></i></div>
+                    <h4 class="service-title">Interactive Dashboards</h4>
+                    <p class="service-desc">Creating dynamic, real-time dashboards to visualize KPIs and analytical
+                        results for stakeholders.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Contact Me Section -->
+        <section id="contact" class="contact-section section-padding">
+            <h2 class="section-title">Contact Me</h2>
+
+            <div class="contact-info-grid">
+                <div class="contact-info-card">
+                    <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                    <h4>Call Me On</h4>
+                    <p>+8801924500300</p>
+                </div>
+                <div class="contact-info-card">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <h4>Location</h4>
+                    <p>Dhaka, Bangladesh</p>
+                </div>
+                <div class="contact-info-card">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <h4>Email</h4>
+                    <p>jannatuljisan5@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group half-width">
+                            <input type="text" id="name" placeholder="Name" required>
+                        </div>
+                        <div class="form-group half-width">
+                            <input type="email" id="email" placeholder="Email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
